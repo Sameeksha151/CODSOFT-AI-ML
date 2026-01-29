@@ -1,0 +1,60 @@
+body {
+    background: linear-gradient(135deg, #821489, #2a5298);
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: #ffffff;
+    color: #000;
+    padding: 2rem;
+    border-radius: 15px;
+    width: 450px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+h1 {
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    margin-bottom: 1.5rem;
+    color: #444;
+}
+
+input[type="file"] {
+    margin-bottom: 1rem;
+}
+
+button {
+    background: #641586;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e3c72;
+}
+
+.result {
+    margin-top: 1.5rem;
+}
+
+.result img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.caption {
+    font-size: 1.1rem;
+    font-weight: bold;
+}

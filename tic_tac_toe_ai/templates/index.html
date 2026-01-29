@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tic Tac Toe AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Tic-Tac-Toe vs AI</h1>
+
+<form method="POST" class="grid">
+    {% for i in range(9) %}
+        <button name="pos" value="{{ i }}">{{ board[i] }}</button>
+    {% endfor %}
+</form>
+
+{% if winner %}
+    <h2>
+        {% if winner == "draw" %}
+            It’s a Draw!
+        {% else %}
+            {{ winner }} Wins!
+        {% endif %}
+    </h2>
+
+    <form method="POST">
+        <button name="reset">Restart Game</button>
+    </form>
+{% endif %}
+
+</body>
+</html>

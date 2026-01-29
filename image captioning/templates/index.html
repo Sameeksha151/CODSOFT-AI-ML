@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Captioning AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1> Image Captioning AI</h1>
+    <p class="subtitle">Upload an image and get an AI-generated caption</p>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" required>
+        <button type="submit">Generate Caption</button>
+    </form>
+
+    {% if image %}
+        <div class="result">
+            <img src="{{ image }}?v={{ range(1, 100000) | random }}" alt="Uploaded Image">
+
+            <p class="caption">{{ caption }}</p>
+        </div>
+    {% endif %}
+</div>
+
+</body>
+</html>

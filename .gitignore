@@ -1,0 +1,8 @@
+__pycache__/
+venv/
+tfenv/
+.env/
+*.h5
+*.pkl
+*.pt
+*.ckpt
